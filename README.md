@@ -19,6 +19,7 @@ You can specify multiple tags, however, the merging order is arbitrary so don't 
 `fetch-secrets` supports the use of an `FS_REGION` env var, which can be configured when applications use different regions
 for their secrets.  Note, the application will still use `AWS_REGION` as normal.
 
+
 ---
 
 ## Running
